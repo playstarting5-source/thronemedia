@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- ======================================================================
+     THRONE MEDIA — one-page site
+     All copy lives in this file. Search for the section you want to edit.
+     To set the booking link: find-and-replace {{BOOKING_URL}} (3 places).
+     Until you do, the buttons fall back to email automatically.
+     ====================================================================== -->
+
+<title>Throne Media — YouTube authority for experts. Real deals for creators.</title>
+<meta name="description" content="Throne Media is Matt Throne's consulting and management practice: YouTube authority for experts with high-ticket offers, and brand-deal negotiation for creators. Performance-based, paid on results rather than retainers.">
+<link rel="canonical" href="https://thronemedia.co/">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://thronemedia.co/">
+<meta property="og:site_name" content="Throne Media">
+<meta property="og:title" content="Throne Media — YouTube authority for experts. Real deals for creators.">
+<meta property="og:description" content="YouTube consulting for experts with high-ticket offers. Brand-deal negotiation for creators. Performance-based, paid on results rather than retainers.">
+<meta property="og:image" content="https://thronemedia.co/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#0F0F0F">
+
+<link rel="preload" href="fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/archivo-italic-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/sourceserif4.woff2" as="font" type="font/woff2" crossorigin>
+
+<style>
+/* ---- Brand tokens (colors come from the TM logo — change them here) ---- */
+:root{
+  --ink:        #0F0F0F;   /* logo background black */
+  --ink-soft:   #181817;   /* raised dark surface */
+  --line-dark:  #2A2925;   /* hairlines on dark */
+  --orange:     #FF9A00;   /* crown orange */
+  --orange-deep:#E38A00;   /* crown shadow facet */
+  --paper:      #F6F3EC;   /* warm paper for the light sections */
+  --line-paper: #DCD7CA;   /* hairlines on paper */
+  --white:      #FFFFFF;
+  --mist:       #B9B6AF;   /* secondary text on dark */
+  --soot:       #55524B;   /* secondary text on paper */
+}
+
+@font-face{
+  font-family:'Archivo';
+  src:url('fonts/archivo-var.woff2') format('woff2');
+  font-weight:100 900; font-style:normal; font-display:swap;
+}
+@font-face{
+  font-family:'Archivo';
+  src:url('fonts/archivo-italic-var.woff2') format('woff2');
+  font-weight:100 900; font-style:italic; font-display:swap;
+}
+@font-face{
+  font-family:'Source Serif 4';
+  src:url('fonts/sourceserif4.woff2') format('woff2');
+  font-weight:200 900; font-style:normal; font-display:swap;
+}
+@font-face{
+  font-family:'Source Serif 4';
+  src:url('fonts/sourceserif4-it.woff2') format('woff2');
+  font-weight:200 900; font-style:italic; font-display:swap;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  background:var(--ink);
+  color:var(--white);
+  font-family:'Source Serif 4', Georgia, serif;
+  font-size:1.0625rem;
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+
+.wrap{max-width:1060px;margin:0 auto;padding:0 24px}
+
+h1,h2,.statement,.eyebrow,.btn,.brand{font-family:'Archivo', 'Helvetica Neue', Arial, sans-serif}
+
+.eyebrow{
+  font-size:.75rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+  display:flex;align-items:center;gap:.6em;
+}
+.eyebrow::before{
+  content:"";width:22px;height:2px;background:var(--orange);flex:none;
+}
+
+/* ---------- header ---------- */
+.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb, var(--ink) 88%, transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line-dark)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;letter-spacing:.08em;font-size:.95rem}
+.brand .crown{width:26px;height:auto;transform:rotate(-9deg) translateY(-2px)}
+.btn{
+  display:inline-block;background:var(--orange);color:var(--ink);text-decoration:none;
+  font-weight:800;font-size:.95rem;letter-spacing:.02em;
+  padding:.8em 1.7em;border-radius:4px;
+  transition:background-color .15s ease, transform .15s ease;
+}
+.btn:hover{background:var(--orange-deep);transform:translateY(-1px)}
+.btn:active{transform:translateY(0)}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:4px}
+.top .btn{padding:.55em 1.2em;font-size:.85rem}
+
+/* ---------- hero ---------- */
+.hero{padding:110px 0 90px}
+.hero h1{
+  font-weight:900;font-size:clamp(2.6rem, 5.3vw, 3.85rem);
+  line-height:1.04;letter-spacing:-.022em;
+}
+@media (max-width:760px){.hero h1 br{display:none}}
+.hero h1 em{font-style:italic;color:var(--orange)}
+.lede{margin-top:28px;max-width:56ch;font-size:clamp(1.05rem,1.6vw,1.2rem);color:var(--mist)}
+.hero-actions{margin-top:38px;display:flex;align-items:center;gap:26px;flex-wrap:wrap}
+.quiet-link{font-size:.95rem;color:var(--mist);text-decoration:underline;text-decoration-color:var(--line-dark);text-underline-offset:4px}
+.quiet-link:hover{color:var(--white)}
+
+@media (prefers-reduced-motion: no-preference){
+  .hero > .wrap > *{animation:rise .6s cubic-bezier(.2,.7,.3,1) both}
+  .hero .lede{animation-delay:.08s}
+  .hero .hero-actions{animation-delay:.16s}
+  @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+}
+
+/* ---------- proof strip ---------- */
+.proof{border-top:1px solid var(--line-dark);border-bottom:1px solid var(--line-dark);background:var(--ink-soft)}
+.proof ul{
+  list-style:none;display:grid;grid-template-columns:1fr 1fr 1fr;
+  align-items:center;padding:24px 0;
+}
+.proof li{
+  font-family:'Archivo', Arial, sans-serif;font-weight:600;font-size:.78rem;
+  letter-spacing:.09em;text-transform:uppercase;color:var(--mist);
+  text-align:center;padding:0 26px;text-wrap:balance;
+}
+.proof li strong{color:var(--white);font-weight:800}
+.proof li + li{border-left:1px solid var(--line-dark)}
+
+/* ---------- light sections ---------- */
+.paper{background:var(--paper);color:var(--ink)}
+.paper .eyebrow{color:var(--soot)}
+.paper h2{font-weight:900;font-size:clamp(1.7rem,3.4vw,2.4rem);letter-spacing:-.015em;line-height:1.08;margin:14px 0 18px}
+.paper p{color:#26241F}
+.paper .quiet-link{color:var(--soot);text-decoration-color:var(--line-paper)}
+.paper .quiet-link:hover{color:var(--ink)}
+
+.services{padding:96px 0}
+.services .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+.svc{max-width:52ch}
+.svc + .svc{border-left:1px solid var(--line-paper);padding-left:64px}
+
+/* ---------- the model (signature section) ---------- */
+.model{background:var(--orange);color:var(--ink);padding:110px 0 120px;position:relative;overflow:hidden}
+.model .eyebrow{color:var(--ink)}
+.model .eyebrow::before{background:var(--ink)}
+.statement{
+  font-weight:900;font-style:italic;
+  font-size:clamp(2.9rem, 9vw, 6.6rem);
+  line-height:.98;letter-spacing:-.025em;text-wrap:balance;
+  margin:26px 0 36px;max-width:12ch;
+}
+.manifesto{max-width:54ch;font-size:clamp(1.1rem,1.7vw,1.3rem);line-height:1.65;font-weight:500}
+.model .crown-mark{
+  position:absolute;right:-70px;bottom:-60px;width:340px;height:auto;
+  transform:rotate(-9deg);opacity:.14;pointer-events:none;
+}
+
+/* ---------- about ---------- */
+.about{padding:96px 0;border-top:1px solid var(--line-paper)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,220px) 1fr;gap:64px;align-items:start}
+.about h2{margin-top:10px}
+.about .bio{max-width:58ch;font-size:1.1rem}
+
+/* ---------- case study (hidden until the first client story is ready) ---------- */
+.case{padding:96px 0;border-top:1px solid var(--line-paper)}
+.case h2{max-width:24ch}
+.case .bio{max-width:58ch}
+
+/* ---------- closing CTA ---------- */
+.close{padding:120px 0;text-align:center}
+.close h2{
+  font-weight:900;font-size:clamp(2.1rem,5.4vw,3.6rem);letter-spacing:-.02em;
+  line-height:1.05;text-wrap:balance;margin-bottom:14px;
+}
+.close .sub{color:var(--mist);max-width:44ch;margin:0 auto}
+.close .hero-actions{justify-content:center;margin-top:34px}
+
+/* ---------- footer ---------- */
+footer{border-top:1px solid var(--line-dark);padding:34px 0}
+footer .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+footer .brand{font-size:.85rem}
+footer .brand .crown{width:22px}
+.fine{font-family:'Archivo', Arial, sans-serif;font-size:.8rem;color:var(--mist);letter-spacing:.04em}
+.fine a{color:var(--mist)}
+.fine a:hover{color:var(--white)}
+
+/* ---------- small screens ---------- */
+@media (max-width: 760px){
+  .hero{padding:76px 0 64px}
+  .services .wrap{grid-template-columns:1fr;gap:52px}
+  .svc + .svc{border-left:0;padding-left:0;border-top:1px solid var(--line-paper);padding-top:52px}
+  .about .wrap{grid-template-columns:1fr;gap:10px}
+  .proof ul{grid-template-columns:1fr;gap:16px;padding:26px 0}
+  .proof li{text-align:left;padding:0}
+  .proof li + li{border-left:0}
+  .model .crown-mark{width:220px;right:-50px;bottom:-40px}
+  footer .wrap{justify-content:center;text-align:center}
+}
+</style>
+</head>
+<body id="top">
+
+<!-- Crown mark, drawn once and reused -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <g id="crown">
+      <path fill="var(--orange)" d="M10 26 L30 46 L48 12 L66 46 L86 26 L79 57 L17 57 Z"/>
+      <path fill="var(--orange-deep)" d="M48 12 L66 46 L86 26 L79 57 L48 57 Z"/>
+      <rect x="15" y="61" width="66" height="9" rx="2" fill="var(--orange)"/>
+      <path fill="var(--orange-deep)" d="M48 61 H79 a2 2 0 0 1 2 2 v5 a2 2 0 0 1 -2 2 H48 Z"/>
+      <circle cx="10" cy="21" r="5" fill="var(--orange)"/>
+      <circle cx="48" cy="8" r="5.5" fill="var(--orange)"/>
+      <circle cx="86" cy="21" r="5" fill="var(--orange-deep)"/>
+    </g>
+  </defs>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Throne Media — back to top">
+      <svg class="crown" viewBox="0 0 96 72" aria-hidden="true"><use href="#crown"/></svg>
+      THRONE MEDIA
+    </a>
+    <a class="btn book" href="{{BOOKING_URL}}">Book a call</a>
+  </div>
+</header>
+
+<main>
+
+<!-- ================================ HERO ================================ -->
+<section class="hero">
+  <div class="wrap">
+    <h1>YouTube authority for <em>experts</em>. <br>Real deals for <em>creators</em>.</h1>
+    <p class="lede">I help experts with high-ticket offers turn YouTube into their best salesperson — and I negotiate the brand deals creators can't get on their own. Paid on performance, because I only take work I can move the needle on.</p>
+    <div class="hero-actions">
+      <a class="btn book" href="{{BOOKING_URL}}">Book a call</a>
+      <a class="quiet-link" href="mailto:info@thronemedia.co">or write to info@thronemedia.co</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ PROOF STRIP ============================= -->
+<section class="proof" aria-label="Track record">
+  <div class="wrap">
+    <ul>
+      <li><strong>$50k+</strong> in brand deals negotiated in the last 12 months</li>
+      <li>Deals closed with brands like <strong>Kalshi</strong></li>
+      <li>Runs his own <strong>28.5k-subscriber</strong> YouTube channel</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============================== SERVICES ============================== -->
+<section class="services paper">
+  <div class="wrap">
+    <div class="svc">
+      <p class="eyebrow">For experts with high-ticket offers</p>
+      <h2>YouTube consulting</h2>
+      <p>You're great at what you do, and invisible where your buyers are looking. I build your YouTube presence like I build my own channel — packaging, titles, content strategy, the whole machine — aimed at one outcome: your channel selling your high-ticket offer while you sleep. This isn't "grow your subscribers." It's authority that converts.</p>
+    </div>
+    <div class="svc">
+      <p class="eyebrow">For creators</p>
+      <h2>Creator &amp; influencer management</h2>
+      <p>Brands are already making money off your audience — the question is whether you're getting your share. I negotiate sponsorships and brand deals for creators, manage the relationships, and take a cut of what I close. You don't pay me; the deals do.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== HOW I WORK (the differentiator) ================= -->
+<section class="model">
+  <svg class="crown-mark" viewBox="0 0 96 72" aria-hidden="true"><use href="#crown" style="--orange:#0F0F0F;--orange-deep:#0F0F0F"/></svg>
+  <div class="wrap">
+    <p class="eyebrow">How I work</p>
+    <p class="statement">I get paid when you do.</p>
+    <p class="manifesto">No retainers. No packages. I work performance-based off your actual revenue — if I don't create results, I don't get paid. That means I say no to most people who book a call, because I only take on offers and audiences I know I can move. If that's you, we'll both know within 20 minutes.</p>
+  </div>
+</section>
+
+<!-- ================================ ABOUT =============================== -->
+<section class="about paper">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">About</p>
+      <h2>Matt Throne</h2>
+    </div>
+    <p class="bio">I'm Matt Throne. I run my own YouTube channel, I've negotiated over $50k in brand deals in the past year, and I've trained deal managers who now close on my playbook. Throne Media is the roof over all of it: consulting for experts, management for creators, deals for both.</p>
+  </div>
+</section>
+
+<!-- ======================= CASE STUDY (hidden) ==========================
+     The first documented client story (Drach) is in progress.
+     When it's ready: fill in the real copy below, then delete the word
+     `hidden` from the <section> tag. Nothing here is published until then.
+     ======================================================================= -->
+<section class="case paper" hidden>
+  <div class="wrap">
+    <p class="eyebrow">Case study</p>
+    <h2>[Client name]: [one-line result]</h2>
+    <p class="bio">[What the channel looked like when we started, what we changed, and what it produced — real numbers only.]</p>
+  </div>
+</section>
+
+<!-- ============================ CLOSING CTA ============================= -->
+<section class="close">
+  <div class="wrap">
+    <h2>Twenty minutes. We'll both know.</h2>
+    <p class="sub">If you've got a high-ticket offer or an audience brands want, worst case you get a good conversation.</p>
+    <div class="hero-actions">
+      <a class="btn book" href="{{BOOKING_URL}}">Book a call</a>
+      <a class="quiet-link" href="mailto:info@thronemedia.co">info@thronemedia.co</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Throne Media — back to top">
+      <svg class="crown" viewBox="0 0 96 72" aria-hidden="true"><use href="#crown"/></svg>
+      THRONE MEDIA
+    </a>
+    <p class="fine"><a href="mailto:info@thronemedia.co">info@thronemedia.co</a> &nbsp;·&nbsp; © 2026 Throne Media</p>
+  </div>
+</footer>
+
+<script>
+/* Until {{BOOKING_URL}} is replaced with a real link, "Book a call"
+   buttons fall back to email so nothing on the live site is broken. */
+document.querySelectorAll('a.book').forEach(function(a){
+  if (a.getAttribute('href').indexOf('{{') === 0) {
+    a.href = 'mailto:info@thronemedia.co?subject=Booking%20a%20call';
+  }
+});
+</script>
+
+</body>
+</html>
