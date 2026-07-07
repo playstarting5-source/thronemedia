@@ -7,22 +7,24 @@
 <!-- ======================================================================
      THRONE MEDIA — one-page site
      All copy lives in this file. Search for the section you want to edit.
-     To set the booking link: find-and-replace {{BOOKING_URL}} (3 places).
-     Until you do, the buttons fall back to email automatically.
+     To set the booking link: find-and-replace {{BOOKING_URL}} (replace all;
+     it appears 5 times counting comments). Until you do, the "Book a call"
+     buttons open an email to info@thronemedia.co instead.
      ====================================================================== -->
 
 <title>Throne Media — YouTube authority for experts. Real deals for creators.</title>
-<meta name="description" content="Throne Media is Matt Throne's consulting and management practice: YouTube authority for experts with high-ticket offers, and brand-deal negotiation for creators. Performance-based, paid on results rather than retainers.">
+<meta name="description" content="Throne Media is Matt Throne's YouTube practice: done-for-you channel growth for experts with high-ticket offers, and brand-deal negotiation for creators. You stay on camera; he runs the rest.">
 <link rel="canonical" href="https://thronemedia.co/">
 
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://thronemedia.co/">
 <meta property="og:site_name" content="Throne Media">
 <meta property="og:title" content="Throne Media — YouTube authority for experts. Real deals for creators.">
-<meta property="og:description" content="YouTube consulting for experts with high-ticket offers. Brand-deal negotiation for creators. Performance-based, paid on results rather than retainers.">
+<meta property="og:description" content="Done-for-you YouTube for experts with high-ticket offers. Brand-deal negotiation for creators. You stay on camera; Matt runs the rest.">
 <meta property="og:image" content="https://thronemedia.co/assets/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Throne Media crown logo and headline on a black background">
 <meta name="twitter:card" content="summary_large_image">
 
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -71,7 +73,7 @@
 }
 
 *{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: no-preference){html{scroll-behavior:smooth}}
 body{
   background:var(--ink);
   color:var(--white);
@@ -97,7 +99,7 @@ h1,h2,.statement,.eyebrow,.btn,.brand{font-family:'Archivo', 'Helvetica Neue', A
 }
 
 /* ---------- header ---------- */
-.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb, var(--ink) 88%, transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line-dark)}
+.top{position:sticky;top:0;z-index:10;background:rgba(15,15,15,.88);background:color-mix(in srgb, var(--ink) 88%, transparent);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid var(--line-dark)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;letter-spacing:.08em;font-size:.95rem}
 .brand .crown{width:26px;height:auto;transform:rotate(-9deg) translateY(-2px)}
@@ -167,7 +169,7 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--orange);outline-offse
   font-weight:900;font-style:italic;
   font-size:clamp(2.9rem, 9vw, 6.6rem);
   line-height:.98;letter-spacing:-.025em;text-wrap:balance;
-  margin:26px 0 36px;max-width:12ch;
+  margin:26px 0 36px;max-width:14ch;
 }
 .manifesto{max-width:54ch;font-size:clamp(1.1rem,1.7vw,1.3rem);line-height:1.65;font-weight:500}
 .model .crown-mark{
@@ -241,7 +243,7 @@ footer .brand .crown{width:22px}
       <svg class="crown" viewBox="0 0 96 72" aria-hidden="true"><use href="#crown"/></svg>
       THRONE MEDIA
     </a>
-    <a class="btn book" href="{{BOOKING_URL}}">Book a call</a>
+    <a class="btn book" href="mailto:info@thronemedia.co?subject=Booking%20a%20call" data-booking="{{BOOKING_URL}}">Book a call</a>
   </div>
 </header>
 
@@ -251,9 +253,9 @@ footer .brand .crown{width:22px}
 <section class="hero">
   <div class="wrap">
     <h1>YouTube authority for <em>experts</em>. <br>Real deals for <em>creators</em>.</h1>
-    <p class="lede">I help experts with high-ticket offers turn YouTube into their best salesperson — and I negotiate the brand deals creators can't get on their own. Paid on performance, because I only take work I can move the needle on.</p>
+    <p class="lede">I help experts with high-ticket offers turn YouTube into their best salesperson — and I negotiate the brand deals creators can't get on their own. You stay on camera; the rest is my job.</p>
     <div class="hero-actions">
-      <a class="btn book" href="{{BOOKING_URL}}">Book a call</a>
+      <a class="btn book" href="mailto:info@thronemedia.co?subject=Booking%20a%20call" data-booking="{{BOOKING_URL}}">Book a call</a>
       <a class="quiet-link" href="mailto:info@thronemedia.co">or write to info@thronemedia.co</a>
     </div>
   </div>
@@ -275,8 +277,8 @@ footer .brand .crown{width:22px}
   <div class="wrap">
     <div class="svc">
       <p class="eyebrow">For experts with high-ticket offers</p>
-      <h2>YouTube consulting</h2>
-      <p>You're great at what you do, and invisible where your buyers are looking. I build your YouTube presence like I build my own channel — packaging, titles, content strategy, the whole machine — aimed at one outcome: your channel selling your high-ticket offer while you sleep. This isn't "grow your subscribers." It's authority that converts.</p>
+      <h2>YouTube, done for you</h2>
+      <p>You're great at what you do, and invisible where your buyers are looking. You don't have 20 spare hours a week to learn YouTube, and you shouldn't need them. You record; I handle everything around it the way I run my own channel — strategy, scripts, titles, thumbnails, editing, publishing — aimed at one outcome: a channel that sells your high-ticket offer while you sleep. This isn't "grow your subscribers." It's authority that converts.</p>
     </div>
     <div class="svc">
       <p class="eyebrow">For creators</p>
@@ -291,8 +293,8 @@ footer .brand .crown{width:22px}
   <svg class="crown-mark" viewBox="0 0 96 72" aria-hidden="true"><use href="#crown" style="--orange:#0F0F0F;--orange-deep:#0F0F0F"/></svg>
   <div class="wrap">
     <p class="eyebrow">How I work</p>
-    <p class="statement">I get paid when you do.</p>
-    <p class="manifesto">No retainers. No packages. I work performance-based off your actual revenue — if I don't create results, I don't get paid. That means I say no to most people who book a call, because I only take on offers and audiences I know I can move. If that's you, we'll both know within 20 minutes.</p>
+    <p class="statement">You record.<br>I do the rest.</p>
+    <p class="manifesto">Full-service YouTube agencies run $3,000 to $30,000 a month, and most won't show you a number until you're on a call. I'm building my public case-study bench right now, so early clients get the whole machine at a founding rate that's an easy yes — with one condition: when it works, I get to publish the results. I still say no to most calls, because I only take on experts whose offer I know I can sell. If that's you, we'll both know within 20 minutes.</p>
   </div>
 </section>
 
@@ -303,7 +305,7 @@ footer .brand .crown{width:22px}
       <p class="eyebrow">About</p>
       <h2>Matt Throne</h2>
     </div>
-    <p class="bio">I'm Matt Throne. I run my own YouTube channel, I've negotiated over $50k in brand deals in the past year, and I've trained deal managers who now close on my playbook. Throne Media is the roof over all of it: consulting for experts, management for creators, deals for both.</p>
+    <p class="bio">I'm Matt Throne. I run my own YouTube channel, I've negotiated over $50k in brand deals in the past year, and I've trained deal managers who now close on my playbook. Throne Media is the roof over all of it: done-for-you YouTube for experts, management for creators, deals for both.</p>
   </div>
 </section>
 
@@ -326,7 +328,7 @@ footer .brand .crown{width:22px}
     <h2>Twenty minutes. We'll both know.</h2>
     <p class="sub">If you've got a high-ticket offer or an audience brands want, worst case you get a good conversation.</p>
     <div class="hero-actions">
-      <a class="btn book" href="{{BOOKING_URL}}">Book a call</a>
+      <a class="btn book" href="mailto:info@thronemedia.co?subject=Booking%20a%20call" data-booking="{{BOOKING_URL}}">Book a call</a>
       <a class="quiet-link" href="mailto:info@thronemedia.co">info@thronemedia.co</a>
     </div>
   </div>
@@ -345,12 +347,11 @@ footer .brand .crown{width:22px}
 </footer>
 
 <script>
-/* Until {{BOOKING_URL}} is replaced with a real link, "Book a call"
-   buttons fall back to email so nothing on the live site is broken. */
+/* "Book a call" buttons open email until {{BOOKING_URL}} is replaced with a
+   real link (see README) — then this switches them to the booking page. */
 document.querySelectorAll('a.book').forEach(function(a){
-  if (a.getAttribute('href').indexOf('{{') === 0) {
-    a.href = 'mailto:info@thronemedia.co?subject=Booking%20a%20call';
-  }
+  var url = a.getAttribute('data-booking');
+  if (url && url.indexOf('{{') !== 0) { a.href = url; }
 });
 </script>
 

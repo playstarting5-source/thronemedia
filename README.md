@@ -14,8 +14,8 @@ Brand colors live in one place: the `:root` block at the top of the `<style>` se
 
 ## Set the booking link (do this once you have a Calendly URL)
 
-Find-and-replace **`{{BOOKING_URL}}`** in `index.html`. It appears **3 times**
-(header button, hero button, closing button). Replace it with your Calendly link,
+Find-and-replace **`{{BOOKING_URL}}`** in `index.html` and replace **all**
+occurrences (it appears 5 times: the 3 buttons plus 2 comments). Replace it with your Calendly link,
 e.g. `https://calendly.com/yourname/intro-call`.
 
 Until you replace it, the site is still safe to use: a small script at the bottom of
